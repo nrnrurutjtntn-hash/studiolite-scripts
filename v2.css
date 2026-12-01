@@ -1,0 +1,24 @@
+/* SL V2: هوية Premium Dark (Midnight / Champagne / Silver) */
+:root{--c-bg:#10131B;--c-bg2:#141924;--c-bg3:#191F2B;--c-card:#191F2B;--c-card2:#252D3B;
+--c-border:rgba(198,166,107,.2);--c-border2:rgba(198,166,107,.09);
+--c-teal:#C6A66B;--c-teal2:#E1C995;--c-teal-g:rgba(198,166,107,.13);--c-teal-g2:rgba(198,166,107,.06);
+--c-text:#F0F1F4;--c-text2:#B9C0CC;--c-text3:#7C8494;--c-bg-on:#10131B;--glow:0 0 22px rgba(198,166,107,.16)}
+body::before{background:radial-gradient(ellipse 70% 45% at 15% 0%,rgba(198,166,107,.07),transparent 60%),radial-gradient(ellipse 60% 40% at 90% 90%,rgba(185,192,204,.04),transparent 60%)!important;background-size:auto!important}
+.nav{background:rgba(16,19,27,.88)}
+.hero h1 em{background:linear-gradient(135deg,#E1C995,#C6A66B,#E1C995)!important;-webkit-background-clip:text;background-clip:text}
+.nav-btn.primary,.btn-submit,.btn-comment,.btn-connect,.btn-copy-full,.cat-pill.active{background:linear-gradient(135deg,#E1C995,#C6A66B)!important;color:#10131B!important;border-color:transparent!important}
+.s-card-code{color:#B9C0CC}.f-textarea{color:#E1C995}
+.v2tabs{display:flex;gap:6px;background:var(--c-card);border:1px solid var(--c-border);border-radius:14px;padding:5px;margin-bottom:18px;width:fit-content}
+.v2tabs button{border:0;background:none;color:var(--c-text2);font-family:var(--sans);font-weight:700;padding:8px 20px;border-radius:10px;cursor:pointer}
+.v2tabs button.on{background:var(--c-card2);color:var(--c-teal2)}
+.vtag{background:linear-gradient(135deg,#E1C995,#C6A66B);color:#10131B;font-weight:900;font-size:.68rem;padding:2px 9px;border-radius:8px}
+.s-card.vipc{background:linear-gradient(160deg,var(--c-card),rgba(198,166,107,.1))}
+.ide{display:grid;grid-template-columns:210px 1fr;gap:12px}
+.tree{background:var(--c-bg2);border-radius:12px;padding:8px;font-size:.8rem;direction:ltr;text-align:left;max-height:340px;overflow:auto}
+.tree .fd{color:var(--c-teal2);padding:6px 6px 2px;font-weight:700}
+.tree button{display:block;width:100%;text-align:left;background:none;border:0;padding:5px 8px 5px 18px;border-radius:7px;cursor:pointer;color:var(--c-text2)}
+.tree button.on{background:var(--c-card2);color:var(--c-text)}
+.frow{background:var(--c-bg2);border:1px solid var(--c-border2);border-radius:10px;padding:8px;margin-bottom:8px}
+.frow .f-textarea{min-height:70px;margin-top:6px}
+.codebox{font:700 1.05rem var(--mono);color:var(--c-teal2);direction:ltr;text-align:center;border:1px dashed var(--c-teal);border-radius:12px;padding:12px;margin:10px 0;user-select:all}
+@media(max-width:640px){.ide{grid-template-columns:1fr}}

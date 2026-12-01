@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SL Scripts</title></head>
+<body style="background:#10131B;color:#E1C995;font-family:sans-serif;text-align:center;padding-top:30vh">جاري التحميل…
+<script>
+fetch('index.html').then(function(r){return r.text()}).then(function(t){
+  t=t.replace('</body>','<script src="v2.js"><\/script></body>');
+  document.open();document.write(t);document.close();
+}).catch(function(){document.body.textContent='تعذر تحميل index.html'});
+</script>
+</body></html>
